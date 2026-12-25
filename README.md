@@ -2,8 +2,7 @@
 
 [![Website Status](https://img.shields.io/badge/Status_Radar-Live-blue)](https://isdownnow.com/)
 [![jsDelivr CDN](https://data.jsdelivr.com/v1/package/gh/isdownnow-network/isdownnow-js/badge)](https://www.jsdelivr.com/package/gh/isdownnow-network/isdownnow-js)
-
-Official JavaScript and Node.js telemetry client, website outage prober, and latency monitor for [IsDownNow Network](https://isdownnow.com/).
+icial JavaScript and Node.js telemetry client, website outage prober, and latency monitor for [IsDownNow Network](https://isdownnow.com/).
 
 [IsDownNow](https://isdownnow.com/) provides an independent real-time service outage radar, uptime monitoring grid, and website status diagnostics tracking global digital platforms, APIs, CDNs, and infrastructure providers.
 
